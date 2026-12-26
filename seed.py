@@ -5,12 +5,13 @@ django.setup()
 from projects.models import Project, Skill
 
 projects = [
-    {"title": "School Management System", "slug": "school-management-system", "short_description": "Helps schools manage fees, students and results.", "description": "A complete school management system built with Django and Bootstrap. Schools can manage students, fees, results, and records in one place.", "category": "web", "tags": "Django, Bootstrap, Python"},
+    {"title": "School Management System", "slug": "school-management-system", "short_description": "Helps schools manage fees, students and results.", "description": "A complete school management system built with Django and Bootstrap. Schools can manage students, fees, results, and records in one place.", "category": "web", "tags": "Django, Bootstrap, Python", "demo_link": "https://pateg.github.io/pategschools/"},
     {"title": "E-commerce Website", "slug": "ecommerce-website", "short_description": "Online business - sell products online.", "description": "A full e-commerce website for online business. Product listings, cart, and order enquiries built with Django and Bootstrap.", "category": "web", "tags": "Django, Bootstrap, Python"},
     {"title": "Fashion Boutique", "slug": "fashion-boutique", "short_description": "Product presentation, WhatsApp ordering and contact info.", "description": "A fashion boutique website showing product presentation, WhatsApp ordering and contact information for easy customer enquiries.", "category": "web", "tags": "Django, Bootstrap, Python"},
     {"title": "Beauty Salon", "slug": "beauty-salon", "short_description": "Shows services, pricing, photographs and appointment enquiries.", "description": "A beauty salon website showing services, pricing, photographs and appointment enquiries.", "category": "web", "tags": "Django, Bootstrap, Python"},
     {"title": "Food and Catering", "slug": "food-and-catering", "short_description": "Show menu, food images and order enquiries.", "description": "A food and catering website to show menu, food images and order enquiries via WhatsApp.", "category": "web", "tags": "Django, Bootstrap, Python"},
     {"title": "Real Estate", "slug": "real-estate", "short_description": "Show property listings, location and enquiry forms.", "description": "A real estate website showing property listings, location and enquiry forms for potential buyers and renters.", "category": "web", "tags": "Django, Bootstrap, Python"},
+    {"title": "Hospital Website", "slug": "hospital-website", "short_description": "Hospital services, doctors and appointment enquiries.", "description": "A hospital website showing services, doctors, and appointment enquiries.", "category": "web", "tags": "HTML, CSS, JavaScript", "demo_link": "https://pateg.github.io/pateghospital-demo/"},
 ]
 
 for p in projects:
@@ -27,4 +28,4 @@ skills = [
 for s in skills:
     Skill.objects.update_or_create(name=s['name'], defaults=s)
 
-print("DONE - 6 projects + 5 skills added!")
+print("DONE - 7 projects + 5 skills added!")
